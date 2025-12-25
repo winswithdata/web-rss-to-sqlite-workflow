@@ -1,0 +1,18 @@
+{
+  "topic_name": "AI regulation and policy",
+  "keywords": [
+    "AI", "artificial intelligence", "model", "foundation model",
+    "regulation", "policy", "bill", "law", "governance",
+    "privacy", "copyright", "safety", "audit", "risk"
+  ],
+  "feeds": [
+    { "source_name": "BBC Technology", "feed_url": "https://feeds.bbci.co.uk/news/technology/rss.xml" },
+    { "source_name": "The Verge", "feed_url": "https://www.theverge.com/rss/index.xml" },
+    { "source_name": "Wired", "feed_url": "https://www.wired.com/feed/rss" },
+    { "source_name": "MIT Technology Review", "feed_url": "https://www.technologyreview.com/feed/" },
+    { "source_name": "Nature News", "feed_url": "https://www.nature.com/subjects/machine-learning/rss" }
+  ],
+  "max_items_per_feed": 60,
+  "notebook_items_limit": 120,
+  "fetch_page_meta": true
+}
